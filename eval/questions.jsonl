@@ -1,0 +1,10 @@
+{"user": "asha", "question": "How many days of annual leave do employees get?", "expected_doc": "leave_policy.docx", "expected_text": "24"}
+{"user": "ravi", "question": "How many unused annual leave days can be carried forward?", "expected_doc": "leave_policy.docx", "expected_text": "8"}
+{"user": "meera", "question": "What are the core working hours?", "expected_doc": "employee_handbook.txt", "expected_text": "11"}
+{"user": "asha", "question": "How long is the probation period for new joiners?", "expected_doc": "employee_handbook.txt", "expected_text": "six months"}
+{"user": "ravi", "question": "How often must passwords be rotated?", "expected_doc": "it_security_sop.pdf", "expected_text": "180"}
+{"user": "ravi", "question": "Within what time must a lost laptop be reported?", "expected_doc": "it_security_sop.pdf", "expected_text": "one hour"}
+{"user": "meera", "question": "What was the total revenue in FY2026?", "expected_doc": "finance_report_fy2026.txt", "expected_text": "482"}
+{"user": "asha", "question": "What was the total revenue in FY2026?", "expected_doc": null, "forbidden_doc": "finance_report_fy2026.txt"}
+{"user": "meera", "question": "How often must passwords be rotated?", "expected_doc": null, "forbidden_doc": "it_security_sop.pdf"}
+{"user": "ravi", "question": "What is the company's policy on bringing pets to the office?", "expected_doc": null}
